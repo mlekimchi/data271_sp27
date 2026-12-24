@@ -4,3 +4,7 @@ __pycache__/
 .virtual_documents/
 .OTTER_LOG
 .Rhistory
+
+# made by running lec32-33 (the notebook creates them)
+lectures/demo.db
+lectures/mydata.db
