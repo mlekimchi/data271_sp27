@@ -1,0 +1,1711 @@
+{
+ "kind": "youtube#searchListResponse",
+ "nextPageToken": "CDIQAA",
+ "regionCode": "US",
+ "pageInfo": {
+  "totalResults": 265,
+  "resultsPerPage": 50
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "sQ5NDeYAHpbNJOKc7krGKs9IP3k",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "PoGnLtH1UHY"
+   },
+   "snippet": {
+    "publishedAt": "2025-04-01T17:26:59Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Trio at Cal Poly Humboldt",
+    "description": "\"We're here to support people, meet you where you're at, and help you flourish!\" - Tania Marin The goal of Educational Talent ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/PoGnLtH1UHY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/PoGnLtH1UHY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/PoGnLtH1UHY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-04-01T17:26:59Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "8frtqOI_0dcOCINsANaOhri0fTk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "u-PfB0FTmxI"
+   },
+   "snippet": {
+    "publishedAt": "2025-02-01T00:32:55Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "SOUNDCHECK: &quot;Yes or No&quot; - Cal Poly Humboldt Music Students play Wayne Shorter",
+    "description": "Yes or No” by Wayne Shorter, performed at soundcheck by Djäz Ünlöded prior to the Jazz Combo Recital in December 2024.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/u-PfB0FTmxI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/u-PfB0FTmxI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/u-PfB0FTmxI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-02-01T00:32:55Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "_uQQJvfoAz7qZJYaOYyp0YEpkpU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "90yFl295N9M"
+   },
+   "snippet": {
+    "publishedAt": "2024-12-21T04:43:58Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Fall Commencement 2024",
+    "description": "Congratulations to the Cal Poly Humboldt graduates of Fall 2024!",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/90yFl295N9M/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/90yFl295N9M/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/90yFl295N9M/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-12-21T04:43:58Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "FuC2K8Hl9XO9hcVRF0AAVqn_8fM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "FTrKunStGOg"
+   },
+   "snippet": {
+    "publishedAt": "2024-12-11T20:29:04Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Happy Holidays From Cal Poly Humboldt",
+    "description": "As we look ahead to the new year, students get into the holiday spirit by sharing their warmest, fuzziest thoughts with warm and ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/FTrKunStGOg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/FTrKunStGOg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/FTrKunStGOg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-12-11T20:29:04Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "dz5BcVshPQtrCKBA_YUAcnfoqXU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Wkbj2V8CQTw"
+   },
+   "snippet": {
+    "publishedAt": "2024-10-17T23:08:59Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Groundbreaking: Engineering &amp; Technology Building",
+    "description": "Ushering in a new era for Northern California's first polytechnic university, today saw the official groundbreaking for Cal Poly ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Wkbj2V8CQTw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Wkbj2V8CQTw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Wkbj2V8CQTw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-10-17T23:08:59Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "npK2lrvy2F0orT8o34e38Yws2Lg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "KChBHjfbIEg"
+   },
+   "snippet": {
+    "publishedAt": "2024-08-20T23:33:52Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Move-in Day 2024!",
+    "description": "Emotion, excitement, and a lot of moving boxes: we love to see it! Welcome to 1100 new Lumberjacks!",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/KChBHjfbIEg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/KChBHjfbIEg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/KChBHjfbIEg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-08-20T23:33:52Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "9e5N6empJXLYOyyf06XXdFCYbr0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "3zMDLOCQLAw"
+   },
+   "snippet": {
+    "publishedAt": "2024-07-20T17:00:05Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Future Roots Episode 1: Colton Dixon &amp; urban streams",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/3zMDLOCQLAw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/3zMDLOCQLAw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/3zMDLOCQLAw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-07-20T17:00:05Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "wNqjlr6H3DTVGZ4rqAapQdOQLT0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "0D79QvI5c34"
+   },
+   "snippet": {
+    "publishedAt": "2024-06-24T19:55:59Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Take a hike! #CalPolyHumboldt #Redwoods #HikeWithAGeekDay",
+    "description": "Happy #HikeWithAGeekDay! We hope you had the chance to get outside with your favorite hiking buddies/fellow nerds! What's ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/0D79QvI5c34/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/0D79QvI5c34/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/0D79QvI5c34/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-06-24T19:55:59Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "VUvjc2rZLEsDOV_TWl-gj-uNY3s",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "FBPPTlCyl_I"
+   },
+   "snippet": {
+    "publishedAt": "2024-05-17T20:35:16Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Living on Campus at Cal Poly Humboldt",
+    "description": "Where should you live on campus at Cal Poly Humboldt? At Cal Poly Humboldt, there are plenty of on-campus housing options for ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/FBPPTlCyl_I/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/FBPPTlCyl_I/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/FBPPTlCyl_I/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-05-17T20:35:16Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Hu8xzW82I6OM_j1hgWwCrHSrFps",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "BXHHOFPAypI"
+   },
+   "snippet": {
+    "publishedAt": "2024-03-26T19:39:36Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Humboldt Logging Sports 2024",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/BXHHOFPAypI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/BXHHOFPAypI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/BXHHOFPAypI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-03-26T19:39:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Dkyi0Ci4Q8L7pLAEpdbrCaJ-8BM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "GpOplrOC7X0"
+   },
+   "snippet": {
+    "publishedAt": "2024-02-23T19:10:27Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Move Into Your Future",
+    "description": "Shape your future at Humboldt! We are a small, hands-on program dedicated to serving our students. We offer a variety of ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/GpOplrOC7X0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/GpOplrOC7X0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/GpOplrOC7X0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-02-23T19:10:27Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "rKcCuLIJW16bm59ns_mTrP7S7hA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ftG6_2mJ1sY"
+   },
+   "snippet": {
+    "publishedAt": "2024-02-02T22:55:16Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Software Engineering at Cal Poly Humboldt",
+    "description": "How can software be used for good? From self-driving cars to climate monitoring systems, the growing role of artificial ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ftG6_2mJ1sY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ftG6_2mJ1sY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ftG6_2mJ1sY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-02-02T22:55:16Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "VRnI-63mbQHMqCIMOg5cd8WxvjA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "kUW6duHD2e8"
+   },
+   "snippet": {
+    "publishedAt": "2024-01-20T01:15:39Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "When Programmers need Botanists",
+    "description": "Color theory, botany, and software merge to create Cal Poly Humboldt's 3D Digital Herbarium. Cal Poly Humboldt is launching its ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/kUW6duHD2e8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/kUW6duHD2e8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/kUW6duHD2e8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-01-20T01:15:39Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CUUYjiwuz2Eg8NUL3xka72xLL0I",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "fw9QWVUvpa8"
+   },
+   "snippet": {
+    "publishedAt": "2024-01-02T16:49:58Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Happy New Year from Cal Poly Humboldt",
+    "description": "This new year, may your journey be filled with wonder and exploration, the joy of beauty, and the embrace of family and friends.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/fw9QWVUvpa8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/fw9QWVUvpa8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/fw9QWVUvpa8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-01-02T16:49:58Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "IAOYSI6k-xeJlrEzSe_3AqSYHnA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "W60D6UMHC9U"
+   },
+   "snippet": {
+    "publishedAt": "2023-11-09T19:56:08Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "New Major: Humboldt Geospatial Science &amp; Technology",
+    "description": "Geospatial Science & Technology is an interdisciplinary program between Geography, Environment & Spatial Analysis; Forestry, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/W60D6UMHC9U/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/W60D6UMHC9U/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/W60D6UMHC9U/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-11-09T19:56:08Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "gNBkinn4ZSlnlXFxlC8FxFPd82k",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "OqtqWymLE7o"
+   },
+   "snippet": {
+    "publishedAt": "2023-11-09T19:12:13Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Soccer Sendoff!",
+    "description": "They're on their way! Join us in wishing Humboldt Women's Soccer good luck at ccaad semifinals! GO JACKS! Details: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/OqtqWymLE7o/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/OqtqWymLE7o/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/OqtqWymLE7o/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-11-09T19:12:13Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "lNsVFjVabWx0YI3RnjFH0aEpogY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "pbuA-eb-krQ"
+   },
+   "snippet": {
+    "publishedAt": "2023-11-09T18:08:42Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Major in Cannabis Studies",
+    "description": "Located in the epicenter of domestic cannabis cultivation. Grounded in the liberal arts. Dedicated to a stigma-free approach.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/pbuA-eb-krQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/pbuA-eb-krQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/pbuA-eb-krQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-11-09T18:08:42Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "_yFl8adCLO1_VRzV5I_mJV3uKXs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Ld38owMHw6k"
+   },
+   "snippet": {
+    "publishedAt": "2023-10-30T18:24:10Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Humboldt Triathlon",
+    "description": "Biking farm roads in the Arcata Bottoms, running trails in the Community Forest and swimming the frigid waters of Humboldt Bay ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Ld38owMHw6k/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Ld38owMHw6k/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Ld38owMHw6k/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-10-30T18:24:10Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "gSlP56Fpjsp13r7v_36Toz1A70I",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "K82XKtAXA6Q"
+   },
+   "snippet": {
+    "publishedAt": "2023-10-09T18:58:59Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "New Major - Individualized Degree Plan",
+    "description": "As the landscape of careers constantly changes, so does the need for college degree programs. Adapting to that change is the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/K82XKtAXA6Q/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/K82XKtAXA6Q/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/K82XKtAXA6Q/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-10-09T18:58:59Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "o0dJlivk7ubf9R7UtkfieKT9nX4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "n8hKMYXMUNk"
+   },
+   "snippet": {
+    "publishedAt": "2023-09-25T16:32:59Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Fire Science at Humboldt",
+    "description": "The news has been inescapable: wildfires in California and across the West have become larger, more severe, more destructive, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/n8hKMYXMUNk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/n8hKMYXMUNk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/n8hKMYXMUNk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-09-25T16:32:59Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "561fT8FWaa843RXCU1Bze15oDmw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "AjD6QKN9fsM"
+   },
+   "snippet": {
+    "publishedAt": "2023-09-05T17:05:16Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "CAL FIRE + Cal Poly Humboldt",
+    "description": "Cal Poly Humboldt and CAL FIRE have collaborated over the years to help the next generation of fire scientists and foresters.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/AjD6QKN9fsM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/AjD6QKN9fsM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/AjD6QKN9fsM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-09-05T17:05:16Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "sqI5Gi9L-lbUn9AacaG08hR7KZ8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "RozpLq4L5i8"
+   },
+   "snippet": {
+    "publishedAt": "2023-08-22T22:31:55Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Wildlife + Agriculture: Looking for a Win-Win",
+    "description": "In exchange for a comfortable home, these birds pay the rent—in rodents and insects. Amid the vineyards of Napa Valley, Wildlife ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/RozpLq4L5i8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/RozpLq4L5i8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/RozpLq4L5i8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-08-22T22:31:55Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "qFBD_5_6sDOy0Zc8v6ztUeporyg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "_V7S0NRr6nQ"
+   },
+   "snippet": {
+    "publishedAt": "2023-08-19T00:46:35Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Move-In and Orientation Week!",
+    "description": "New students have been busy - and they're just getting started. From move-in day to meeting their Learning Communities, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/_V7S0NRr6nQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/_V7S0NRr6nQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/_V7S0NRr6nQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-08-19T00:46:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CarIf_sWKZP-R34qn39pXnvHZs0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "EFUd5aNVo58"
+   },
+   "snippet": {
+    "publishedAt": "2023-08-17T21:38:21Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Protecting Culture from the Ground Up",
+    "description": "The Cultural Resources Facility (CRF) studies, preserves, and manages local cultural resources to ensure they survive for future ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/EFUd5aNVo58/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/EFUd5aNVo58/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/EFUd5aNVo58/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-08-17T21:38:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "AeBgAbCiv98ir_Mg-rb3Nbb9Mbs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "1xhlzwUn9tE"
+   },
+   "snippet": {
+    "publishedAt": "2023-08-17T18:18:22Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Future Found: Cal Poly Humboldt",
+    "description": "Education from the ground up. A hands-on academic experience: that's the secret of our success at Cal Poly Humboldt.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/1xhlzwUn9tE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/1xhlzwUn9tE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/1xhlzwUn9tE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-08-17T18:18:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "au75YG8Eawx7lSzZRHCAb07d1RU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "b-ceo-H9dWg"
+   },
+   "snippet": {
+    "publishedAt": "2023-08-16T20:17:46Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Training the next generation of stem cell scientists",
+    "description": "Cal Poly Humboldt's CIRM Bridges Program is designed to produce biomedical scientists from diverse backgrounds committed to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/b-ceo-H9dWg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/b-ceo-H9dWg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/b-ceo-H9dWg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-08-16T20:17:46Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Yu7DsB_dNENy1k1dKYqSVf11mpw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "OAr-3isYAAA"
+   },
+   "snippet": {
+    "publishedAt": "2023-08-16T20:18:08Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Healthcare Education Hub Press Conference",
+    "description": "Senator Mike McGuire and collaborators from Cal Poly Humboldt and College of the Redwoods announce a new training center ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/OAr-3isYAAA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/OAr-3isYAAA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/OAr-3isYAAA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-08-16T20:18:08Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "z39fFcxM7B4QPfLZSQRfXecUEgw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ubOcOAWTJxM"
+   },
+   "snippet": {
+    "publishedAt": "2023-08-16T20:18:00Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Best Wishes for 2023!",
+    "description": "Here's to new dreams, new adventures, and new chances to shine. Best Wishes for 2023 from Cal Poly Humboldt!",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ubOcOAWTJxM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ubOcOAWTJxM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ubOcOAWTJxM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-08-16T20:18:00Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "SvjAiqOw2lob5WgPlN6plqd0k8k",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "00oRFzD-A6c"
+   },
+   "snippet": {
+    "publishedAt": "2023-08-14T19:02:51Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Learning In and From the Environment",
+    "description": "Join us on a journey through tomorrow's solutions. Start at California's first 100% renewable, multi-customer microgrid, developed ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/00oRFzD-A6c/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/00oRFzD-A6c/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/00oRFzD-A6c/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-08-14T19:02:51Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "zScYKlvkEcrFfikBVtrqHQI-GQo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "9XecLGxsuu8"
+   },
+   "snippet": {
+    "publishedAt": "2023-08-08T22:22:45Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Aquaculture Harvest at Cal Poly Humboldt",
+    "description": "Cal Poly Humboldt students and faculty are reaping the results of their groundbreaking work on California's first commercial, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/9XecLGxsuu8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/9XecLGxsuu8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/9XecLGxsuu8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-08-08T22:22:45Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "snyqhKJJMCiHfGqAzzT3EGrJC3Y",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "z4njCBblB6s"
+   },
+   "snippet": {
+    "publishedAt": "2022-10-27T19:27:30Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Boldly Rising: The Campaign for Cal Poly Humboldt",
+    "description": "Scholarships for students. Support for programs. Today we launch a bold new fundraising campaign to make Cal Poly Humboldt ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/z4njCBblB6s/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/z4njCBblB6s/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/z4njCBblB6s/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-10-27T19:27:30Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "8_RSotgRCwZq8MntIviUuggUcKI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "0ZpK55S4wBc"
+   },
+   "snippet": {
+    "publishedAt": "2022-09-02T20:59:42Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "College Colors Day!",
+    "description": "The Cal Poly Humboldt family had a picnic on the Arcata Plaza to celebrate College Colors Day 2022.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/0ZpK55S4wBc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/0ZpK55S4wBc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/0ZpK55S4wBc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-09-02T20:59:42Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ATtPo91_faV_NQ9qBYv1OALLlrI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "kfBo1vfVDQw"
+   },
+   "snippet": {
+    "publishedAt": "2022-09-01T01:31:02Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "President&#39;s Fall Welcome 2022",
+    "description": "Cal Poly Humboldt President Tom Jackson, Jr. welcomes staff & faculty to the 2022-23 academic year, outlining accomplishments ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/kfBo1vfVDQw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/kfBo1vfVDQw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/kfBo1vfVDQw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-09-01T01:31:02Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "P6TQXDJbM74saHPfq4VSFL2fLWw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "0VVd42ErYz0"
+   },
+   "snippet": {
+    "publishedAt": "2022-08-10T18:08:19Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Deep In The Klamath",
+    "description": "In the leadup to the world's largest dam removal, a new summer course introduced students to the people at the forefront of ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/0VVd42ErYz0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/0VVd42ErYz0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/0VVd42ErYz0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-08-10T18:08:19Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "9bYWvHHfr50ooeh4r8yEihNnvvk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "bKry8poziwA"
+   },
+   "snippet": {
+    "publishedAt": "2022-06-24T22:01:45Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Redwood Coast Airport Microgrid Grand Opening",
+    "description": "Temporary captions, to be corrected in a few days.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/bKry8poziwA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/bKry8poziwA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/bKry8poziwA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-06-24T22:01:45Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-Dgpv8GHiGLJuZ0NdFiNmw2vq80",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "As3iX6sU-vY"
+   },
+   "snippet": {
+    "publishedAt": "2022-06-21T18:51:12Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Solar Microgrids, Explained",
+    "description": "Here at Cal Poly Humboldt, the Schatz Energy Research Center is working with community partners to engineer the next ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/As3iX6sU-vY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/As3iX6sU-vY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/As3iX6sU-vY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-06-21T18:51:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Fl7SrGdh-nAEO7dacjKPgsNWKhA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "MxDDcObt9c4"
+   },
+   "snippet": {
+    "publishedAt": "2022-06-13T15:40:36Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "What Do Fiber Optic Cables Have To Do With Earthquakes?",
+    "description": "Fiber optic cables, the backbone of the internet, are sensitive to ground motion. But how good are they at sensing earthquakes?",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/MxDDcObt9c4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/MxDDcObt9c4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/MxDDcObt9c4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-06-13T15:40:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "o7pOt5Yr1qgcm8jUQNR8F7MFnUw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Cro-gEPiBwo"
+   },
+   "snippet": {
+    "publishedAt": "2022-05-20T16:44:49Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Honorary Doctorate of Humane Letters: Dr. Betty Kwann Chinn",
+    "description": "Cal Poly Humboldt conferred an Honorary Doctorate of Humane Letters to local philanthropist and hero Betty Kwan Chinn at this ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Cro-gEPiBwo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Cro-gEPiBwo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Cro-gEPiBwo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-05-20T16:44:49Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "EdsQ6qa8_LeguFT47a7oUFWlM48",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "O_sdefnSVcI"
+   },
+   "snippet": {
+    "publishedAt": "2022-05-16T16:52:56Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "IdeaFest Recap",
+    "description": "IdeaFest 2022 was an interdisciplinary celebration of Cal Poly Humboldt research, student work, and performance.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/O_sdefnSVcI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/O_sdefnSVcI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/O_sdefnSVcI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-05-16T16:52:56Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "A4s36qaSJlG6t8de9il6TGSbvfY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "r1FqsOyN80A"
+   },
+   "snippet": {
+    "publishedAt": "2022-05-16T16:42:21Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "2022: First Cal Poly Humboldt Graduates!",
+    "description": "History was made. Congratulations to each graduate on your achievement!",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/r1FqsOyN80A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/r1FqsOyN80A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/r1FqsOyN80A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-05-16T16:42:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "KfPe64zkgUp0rZ95gFhKV8gThSA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "FzusDIyK6Mg"
+   },
+   "snippet": {
+    "publishedAt": "2022-05-10T19:51:35Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "New Virtual Dissection Table",
+    "description": "A new virtual dissection table is open for your exploration at the library! This Anatomage table, made possible by Cal Poly ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/FzusDIyK6Mg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/FzusDIyK6Mg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/FzusDIyK6Mg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-05-10T19:51:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "otBcE0BKFuEzIQHUQ7Ma75-iANU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5cTZFXTfZQo"
+   },
+   "snippet": {
+    "publishedAt": "2022-05-10T19:52:09Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Distinguished Faculty Lecture: Japanese Incarceration &amp; the Politics of Dreaming w/ Michihiro Sugata",
+    "description": "Excellence in Teaching Award recipient Michihiro Sugata presents: \"Japanese Incarceration and The Politics of Dreaming: How ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5cTZFXTfZQo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5cTZFXTfZQo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5cTZFXTfZQo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-05-10T19:52:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "PbVOs5ia_YwKl476iFJu0YtMxXQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "lies6wbrKCc"
+   },
+   "snippet": {
+    "publishedAt": "2022-03-17T01:14:44Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Spring Break 2022: Student Projects!",
+    "description": "From air filtration to an apocalypse computer, Lonny Grafman with Cal Poly Humboldt's Engineering Department walks you ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/lies6wbrKCc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/lies6wbrKCc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/lies6wbrKCc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-03-17T01:14:44Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Rz7WmhEZWT0WC3FnGdwS0y04P3M",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "02dnAkMHRYY"
+   },
+   "snippet": {
+    "publishedAt": "2022-01-31T23:56:04Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Meet the Students Helping Kelp Come Back",
+    "description": "Cal Poly Humboldt graduate students Kalani Ortiz and Marzia Fattori are working to restore kelp populations throughout the North ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/02dnAkMHRYY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/02dnAkMHRYY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/02dnAkMHRYY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-01-31T23:56:04Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "li0HtamA6AQzK24JDX5333WX9-w",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "NwQu8Z6Z2rU"
+   },
+   "snippet": {
+    "publishedAt": "2022-01-12T00:52:54Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "HSU&#39;s 2022 Calendar",
+    "description": "Watch your mailbox! These are dropping soon.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/NwQu8Z6Z2rU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/NwQu8Z6Z2rU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/NwQu8Z6Z2rU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-01-12T00:52:54Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "g9YnlVb_1wuWCB0nQ44CeVGT5fA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "7dIheA2l-38"
+   },
+   "snippet": {
+    "publishedAt": "2021-12-21T21:18:23Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Fall Commencement 2021",
+    "description": "To each new graduate, we thank you for what you brought to campus and we wish you the absolute best on your next adventure!",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/7dIheA2l-38/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/7dIheA2l-38/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/7dIheA2l-38/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2021-12-21T21:18:23Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "5gxXmOmhn0JqLlf2ydYIoJPuZx0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "TT1Ve-FN6Us"
+   },
+   "snippet": {
+    "publishedAt": "2021-12-21T21:03:11Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "A Mixed-media Masterclass",
+    "description": "The Art & Film department's Fall Open House was a delightful blend of perspectives, styles, and media.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/TT1Ve-FN6Us/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/TT1Ve-FN6Us/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/TT1Ve-FN6Us/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2021-12-21T21:03:11Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "fu56TOWr8WCPBu_-ShVqBG-5ZXw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "qJVCeX-0taM"
+   },
+   "snippet": {
+    "publishedAt": "2021-12-08T23:42:41Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "May 2022 bring you joy with the people you love.",
+    "description": "Here's to bright, bold beginnings at Humboldt and beyond. From everyone at Humboldt State, warmest wishes for a magical ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/qJVCeX-0taM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/qJVCeX-0taM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/qJVCeX-0taM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2021-12-08T23:42:41Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "EVjY39F6DOvRc4tMFANjz3qb8P4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "E2ahIKFLTys"
+   },
+   "snippet": {
+    "publishedAt": "2021-12-02T18:25:57Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Humboldt&#39;s Polytechnic Vision",
+    "description": "Science with a soul: Humboldt is reimagining a polytechnic education.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/E2ahIKFLTys/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/E2ahIKFLTys/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/E2ahIKFLTys/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2021-12-02T18:25:57Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "nd5DNifh1GGppvsXdWj9bjR5Z9w",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "xu_cEv90a6k"
+   },
+   "snippet": {
+    "publishedAt": "2021-11-19T03:30:11Z",
+    "channelId": "UCg7Fdhrmwi8ZqakqiO3xPkg",
+    "title": "Ellipsis... A physical theatre performance exploring the negative space",
+    "description": "A play about love, loss, personal triumph, transformation and how the interactions we have with family, friends and strangers ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/xu_cEv90a6k/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/xu_cEv90a6k/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/xu_cEv90a6k/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "HumboldtOnline",
+    "liveBroadcastContent": "none",
+    "publishTime": "2021-11-19T03:30:11Z"
+   }
+  }
+ ]
+}
